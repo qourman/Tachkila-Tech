@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Saharan color palette */
+    --background: 35 40% 96%;
+    --foreground: 25 40% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 25 40% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 40% 20%;
+
+    /* Terracotta primary */
+    --primary: 15 75% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Turquoise accent */
+    --secondary: 180 45% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Sand beige muted */
+    --muted: 35 30% 90%;
+    --muted-foreground: 25 25% 45%;
+
+    /* Desert orange accent */
+    --accent: 25 85% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 15 75% 55%;
+
+    --radius: 0.75rem;
+    
+    /* Saharan gradients */
+    --gradient-sunset: linear-gradient(135deg, hsl(25 85% 60%), hsl(15 75% 55%));
+    --gradient-desert: linear-gradient(180deg, hsl(35 40% 96%), hsl(35 30% 90%));
+    --gradient-sky: linear-gradient(135deg, hsl(180 45% 55%), hsl(195 60% 65%));
+    
+    /* Shadows with warmth */
+    --shadow-warm: 0 10px 30px -10px hsl(15 75% 55% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(25 40% 20% / 0.1);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 25 30% 12%;
+    --foreground: 35 20% 90%;
+
+    --card: 25 25% 15%;
+    --card-foreground: 35 20% 90%;
+
+    --popover: 25 25% 15%;
+    --popover-foreground: 35 20% 90%;
+
+    --primary: 15 75% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 180 45% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 25 20% 20%;
+    --muted-foreground: 35 15% 60%;
+
+    --accent: 25 85% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 20% 25%;
+    --input: 25 20% 25%;
+    --ring: 15 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+    direction: rtl;
+  }
+}
